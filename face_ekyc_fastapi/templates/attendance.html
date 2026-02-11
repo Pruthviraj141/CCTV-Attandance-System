@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Monitoring - Face Recognition</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>👥 Attendance Monitoring</h1>
+      <p>Real-time face recognition system</p>
+    </div>
+
+    <div class="video-container">
+      <video id="video" autoplay playsinline></video>
+    </div>
+    <canvas id="canvas" class="hidden"></canvas>
+
+    <div class="recognition-panel">
+      <h3>Recognition Status</h3>
+      <div class="recognition-info">
+        <div class="info-item">
+          <label>Detected Person</label>
+          <div id="detectedName" class="value">-</div>
+        </div>
+        <div class="info-item">
+          <label>Confidence</label>
+          <div id="confidence" class="value">-</div>
+        </div>
+        <div class="info-item">
+          <label>Last Seen</label>
+          <div id="lastSeen" class="value">-</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="status" class="status status-info">Initializing camera...</div>
+
+    <div class="button-group">
+      <button id="startBtn" class="btn-success" disabled>Start Monitoring</button>
+      <button id="stopBtn" class="btn-danger" disabled>Stop Monitoring</button>
+      <a href="/" class="btn-secondary" style="text-decoration: none; display: inline-block; text-align: center;">Back to Home</a>
+    </div>
+
+    <div class="footer">
+      <p>💡 Tip: Press SPACE to start/stop, ESC to stop</p>
+    </div>
+  </div>
+
+  <script src="/static/attendance.js"></script>
+</body>
+</html>
